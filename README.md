@@ -95,6 +95,7 @@ dsa-cpp/
 - Rotate Matrix by 90 degrees Problem
 - Spiral Matrix Problem
 - Subarray Sum Equals K Problem
+- Pascals Triangle I
 
 ## Author
 
