@@ -23,7 +23,7 @@ vector<int> ls;
                         ls.push_back(nums[i]);
                     }
                 }
-                if(ls.size() == 2){
+                if(ls.size() == 2){ 
                     break;
                 }
         }
