@@ -96,6 +96,7 @@ dsa-cpp/
 - Spiral Matrix Problem
 - Subarray Sum Equals K Problem
 - Pascals Triangle I
+- Majority Element II
 
 ## Author
 
