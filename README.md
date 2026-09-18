@@ -101,6 +101,7 @@ dsa-cpp/
 ### 07 - Linked Lists
 
 - Deletion of a Node
+- Middle of a LL
 
 ## Author
 
