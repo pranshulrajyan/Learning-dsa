@@ -98,6 +98,10 @@ dsa-cpp/
 - Pascals Triangle I
 - Majority Element II
 
+### 07 - Linked Lists
+
+- Deletion of a Node
+
 ## Author
 
 **Pranshul Rajyan**
