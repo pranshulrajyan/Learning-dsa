@@ -102,6 +102,7 @@ dsa-cpp/
 
 - Deletion of a Node
 - Middle of a LL
+- Remove LL elements
 
 ## Author
 
