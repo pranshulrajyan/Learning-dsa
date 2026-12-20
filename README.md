@@ -97,6 +97,8 @@ dsa-cpp/
 - Subarray Sum Equals K Problem
 - Pascals Triangle I
 - Majority Element II
+- Leaders in Array
+- 3sum
 
 ### 07 - Linked Lists
 
