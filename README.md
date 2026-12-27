@@ -106,7 +106,7 @@ dsa-cpp/
 - Middle of a LL
 - Remove LL elements
 
-### 07 - Linked Lists
+### 08 - Dynamic Programming
 
 - Fibonacci Number
 
