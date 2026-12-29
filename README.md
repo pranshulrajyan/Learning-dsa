@@ -100,16 +100,6 @@ dsa-cpp/
 - Leaders in Array
 - 3sum
 
-### 07 - Linked Lists
-
-- Deletion of a Node
-- Middle of a LL
-- Remove LL elements
-
-### 08 - Dynamic Programming
-
-- Fibonacci Number
-
 ## Author
 
 **Pranshul Rajyan**
